@@ -1,0 +1,35 @@
+/* App Root Styles */
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+/* Global scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--neutral-light-gray);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--neutral-medium-gray);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--secondary-gray);
+}
+
+/* Firefox Scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--neutral-medium-gray) var(--neutral-light-gray);
+}
